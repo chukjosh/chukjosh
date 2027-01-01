@@ -187,9 +187,9 @@ Apache · Swagger · Selenium · Puppeteer · Apache Airflow · Zapier · n8n ·
   </a>
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <i>"Stay curious, keep building, and never stop learning."</i>
-</p>
+</p> -->
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:238636,50:161B22,100:0D1117&height=100&section=footer" width="100%" />
