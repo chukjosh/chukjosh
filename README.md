@@ -1,5 +1,3 @@
-Happy New Year
-
 <!-- Header -->
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:238636&height=180&section=header&text=Joshua%20Chukwurah&fontSize=42&fontColor=ffffff&animation=twinkling&fontAlignY=35&desc=Computer%20Scientist%20%7C%20Software%20Engineer&descAlignY=55&descSize=16" width="100%" />
